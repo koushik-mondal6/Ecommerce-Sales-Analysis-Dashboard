@@ -55,5 +55,6 @@ Example observations from the dashboard:
 - The Consumer segment can be compared with Corporate and Home Office using interactive filters.
 
 Screenshot
+Show what dashboard looks like-
 ![E-Commerce Sales Analysis Dashboard](https://github.com/koushik-mondal6/Ecommerce-Sales-Analysis-Dashboard/blob/main/Dynamic%20Dashboard.png)
 
